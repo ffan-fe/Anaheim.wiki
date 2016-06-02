@@ -12,5 +12,5 @@
 
 1. [xadmin项目介绍及配置](https://github.com/ffan-fe/Anaheim/wiki/xadmin项目介绍及配置)
 2. [bp项目介绍与配置](https://github.com/ffan-fe/Anaheim/wiki/bp项目介绍与配置)
-3. 代码提交攻略
+3. [代码提交攻略](http://wiki.dianshang.wanda.cn/pages/viewpage.action?pageId=10978673)其中**Gerrit基本操作V0.2.pptx**这个详细且重要
 4. 玩转Bug管理系统
