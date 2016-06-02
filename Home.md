@@ -1,1 +1,16 @@
-Welcome to the Anaheim wiki!
+# bp后台漫游指南
+
+在进入副本前注意检查是否已完成[前置任务](https://github.com/ffan-fe/ffan-fe/wiki) 并获得了一下关键道具
+
+- OA账户(即登录万信的账号)
+- 万达邮箱
+- Gitlab账号 [传送门](http://work.dianshang.wanda.cn)
+
+***
+
+都准备好了? 请按顺序攻略一下副本
+
+1. [xadmin项目介绍及配置](https://github.com/ffan-fe/Anaheim/wiki/xadmin项目介绍及配置)
+2. [bp项目介绍与配置](https://github.com/ffan-fe/Anaheim/wiki/bp项目介绍与配置)
+3. 代码提交攻略
+4. 玩转Bug管理系统
