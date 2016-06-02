@@ -5,6 +5,7 @@
 - OA账户(即登录万信的账号)
 - 万达邮箱
 - Gitlab账号 [传送门](http://work.dianshang.wanda.cn)
+- jira账号(任务&BUG系统)[传送门](http://jira.dianshang.wanda.cn/secure/Dashboard.jspa)
 
 ***
 
@@ -13,4 +14,3 @@
 1. [xadmin项目介绍及配置](https://github.com/ffan-fe/Anaheim/wiki/xadmin项目介绍及配置)
 2. [bp项目介绍与配置](https://github.com/ffan-fe/Anaheim/wiki/bp项目介绍与配置)
 3. [代码提交攻略](http://wiki.dianshang.wanda.cn/pages/viewpage.action?pageId=10978673)其中**Gerrit基本操作V0.2.pptx**这个详细且重要
-4. 玩转Bug管理系统
