@@ -15,6 +15,11 @@
 4. [Gulp](http://gulpjs.com/)
 5. [Webpack](https://webpack.github.io/)
 
+#### 几个内部使用的公共库
+1. [bp-admin-skin](https://github.com/ffan-fe/bp-admin-skin) 公共的样式库
+2. [fancyui](https://github.com/ffan-fe/Anaheim) 公共的组件库
+查看上面两个库的文档例子请[猛击这里](http://www.fancyui.org/)
+
 #### 怎么把项目跑起来
 1. 进入项目目录
 2. npm install
