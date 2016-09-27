@@ -21,16 +21,29 @@ Overview
 Getting Started
 -------
 
-安装Adam
+在安装之前, 请先 fixing npm permissions
+
+```bash
+whoami  查看当前用户名
+
+npm config get prefix  查找目录
+
+sudo chown -R $(whoami) $(npm config get prefix) 一句搞定
 ```
-npm install -g bp-adam
+如果不想在父级改变权限也可根据[NPM文档](https://docs.npmjs.com/getting-started/fixing-npm-permissions) 分别设置 *node_modules*, *share*, *bin* 的权限
+
+安装Adam
+```bash
+pm install -g bp-adam
 ```
 
 接下来使用下列API来执行相关操作
 
-```
+```bash
 bp init
+
 bp start
+
 bp deploy "我要发布项目拉!"
 ```
 
