@@ -92,10 +92,40 @@ Config.json
 关于老项目的升级
 -------
 
-操作上不用对老的项目进行任何修改. 只是不再使用项目本身的*webpack config* 来编译 and 运行项目, 还没有做迁移的项目也可以继续使用老的方法编译, 提交代码的方式也和以前一样(和后端的代码一起, 比如都合在xadmin这个库里)
+#### 关于运行和编译
+不再使用项目本身的*webpack config* 来编译 and 运行项目, 还没有做迁移的项目也可以继续使用老的方法编译, 提交代码的方式也和以前一样(和后端的代码一起, 比如都合在xadmin这个库里)
 
 这次Adam工具里非常重要的文件**confing.json**,  这个不用手动创建了. 在运行*start* or *deploy* 的时候如果没有找到配置文件会以交互式的形式引导玩家创建此文件, 之后如果需要代理(解决本地调试跨域的问题), 再去里面自行添加.
 
+#### 关于接口的访问
+新申请的域名是
+padmin.ffan.com
+padmin.sit.ffan.com
+padmin.test.ffan.com
+新项目都会以这几个域作为入口,  所以之前所有
+```
+/moon/api
+```
+这类的访问的接口都将失效,  因为实际的访问路径是
+
+	http://padmin.ffan.com/moon/api
+
+都是404的节奏, 届时会在[bp-utils](https://github.com/ffan-fe/bp-utils)工具包里面提供 *api* 工具,  兼容 *angular $http* 签名, 以减少替换修改工作. 此工具除了封装 *http* 之外, 会转换
+```
+/moon/api
+```
+为正确的api地址, 比如
+```
+https://admin.ffan.com/moon/api
+http://admin.sit.ffan/moon/api
+```
+如果使用**绝对地址**,  那么将不会做任何转换
+
+#### bp-admin-skin的升级
+注意升级到最新版本, 大部分项目都是 *latest* , 一般运行 *npm update* 即可, 不是的可以改成 *latest* 再重新装一次
+
+#### 修改 .gitignore
+添加 **build** 进.gitignore, build里是deploy时生成的文件夹, 里面是编译的代码, 没有必要进代码库
 
 详说deploy指令
 -------
