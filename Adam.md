@@ -110,7 +110,7 @@ padmin.test.ffan.com
 
 	http://padmin.ffan.com/moon/api
 
-都是404的节奏, 届时会在[bp-utils](https://github.com/ffan-fe/bp-utils)工具包里面提供 *api* 工具,  兼容 *angular $http* 签名, 以减少替换修改工作. 此工具除了封装 *http* 之外, 会转换
+都是404的节奏, 届时会在[bp-utils](https://github.com/ffan-fe/bp-utils)工具包里面提供 *api* 工具,  包装了 *angular $http* 之外, 有个重要的功能是会转换
 ```
 /moon/api
 ```
@@ -120,9 +120,12 @@ https://admin.ffan.com/moon/api
 http://admin.sit.ffan/moon/api
 ```
 如果使用**绝对地址**,  那么将不会做任何转换
+bp-utils的依赖版本暂时以tag的形式 **bp-utils@pure** 所以优先选择对之前版本没有依赖的项目升级
 
-#### bp-admin-skin的升级
+#### 升级 bp-admin-skin
 注意升级到最新版本, 大部分项目都是 *latest* , 一般运行 *npm update* 即可, 不是的可以改成 *latest* 再重新装一次
+
+#### 升级 ng-annotate-loader
 
 #### 修改 .gitignore
 添加 **build** 进.gitignore, build里是deploy时生成的文件夹, 里面是编译的代码, 没有必要进代码库
