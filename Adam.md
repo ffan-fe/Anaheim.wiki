@@ -34,7 +34,7 @@ sudo chown -R $(whoami) $(npm config get prefix) 一句搞定
 
 安装Adam
 ```bash
-pm install -g bp-adam
+npm install -g bp-adam
 ```
 
 接下来使用下列API来执行相关操作
