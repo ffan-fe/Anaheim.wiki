@@ -15,3 +15,4 @@
 2. [bp项目介绍与配置](https://github.com/ffan-fe/Anaheim/wiki/bp项目介绍与配置)
 3. [代码提交攻略](http://wiki.dianshang.wanda.cn/pages/viewpage.action?pageId=10978673)其中**Gerrit基本操作V0.2.pptx**这个详细且重要
 4. [Adam工具文档](https://github.com/ffan-fe/Anaheim/wiki/Adam)
+5. [接入opads升级指南](https://github.com/ffan-fe/Anaheim/wiki/接入opads升级指南)
