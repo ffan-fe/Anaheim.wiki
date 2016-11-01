@@ -104,3 +104,10 @@ if (process.env.DEBUG) {
 - ng-annotate-loader
 - ffan-bp-menu
 - ffan-bp-header
+
+skin版本一般都是latest, 直接升级就可以了
+ng-annotate-loader 如果报错则升级为0.2.0
+
+注意这两个是不兼容版本, 老项目维持不动
+ffan-bp-menu   ^2.0.0
+ffan-bp-header ^2.0.0
