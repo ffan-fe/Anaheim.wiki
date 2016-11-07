@@ -58,7 +58,8 @@ Ajax的替换到这里就结束了, [bp-ajax](http://work.dianshang.wanda.cn/bp-
 
 接着修改app.js, 在文档中引入安装包 （bp-check-login）
 
-import checkLogin from 'bp-check-login';
+		import checkLogin from 'bp-check-login';
+
 
 接着修改app.js, 在文档的末尾添加
 ```javascript
