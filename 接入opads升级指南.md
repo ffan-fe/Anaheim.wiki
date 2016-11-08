@@ -137,12 +137,14 @@ if (process.env.DEBUG) {
 
 ## 升级bp-admin-skin到最新
 ```javascript
- npm update bp-admin-skin
+ npm uninstall bp-admin-skin
+ npm install bp-admin-skin
 ```
 ## 升级ng-annotate-loader
 属于个别情况, 如果报错, 可升级为 `0.2.0` 再做尝试
 ```javascript
- npm update ng-annotate-loader@0.2.0
+ npm uninstall ng-annotate-loader
+ npm install ng-annotate-loader@0.2.0
 ```
 
 以上
