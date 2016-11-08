@@ -20,6 +20,19 @@
 
 		npm install --save bp-ajax
 
+在app.js中，增加如下 bp-ajax模块
+
+```javascript
+**import bpAjax from 'bp-ajax';**
+angular.module('app', [
+  uiRouter,
+  Common.name,
+  Components.name,
+  Services.name,
+  **bpAjax.name**
+])
+```
+
 下面将举例说明
 ```javascript
 // 之前发请求可能长这样
