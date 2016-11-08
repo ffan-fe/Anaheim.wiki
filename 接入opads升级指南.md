@@ -102,6 +102,11 @@ if (process.env.DEBUG) {
  </body>
 ```
 
+## 修改favicon路径
+```html
+<link rel="shortcut icon" href="https://admin.ffan.com/favicon.ico">
+```
+
 ## 升级menu和header
 原因同Ajax
 
@@ -127,19 +132,17 @@ if (process.env.DEBUG) {
 ```
 原因是除了 `menu` 里面 还有其他的地方在引用此常量, 以判断环境状态. 是为了增加清晰度和可读性.
 
-## 修改favicon路径
-```html
-<link rel="shortcut icon" href="https://admin.ffan.com/favicon.ico">
-```
-
 ## 修改 .gitignore
 添加 **build** 进.gitignore, build里是deploy时生成的文件夹, 里面是编译的代码, 没有必要进代码库
 
 ## 升级bp-admin-skin到最新
-
+```javascript
+ npm update bp-admin-skin
+```
 ## 升级ng-annotate-loader
 属于个别情况, 如果报错, 可升级为 `0.2.0` 再做尝试
-
-
+```javascript
+ npm update ng-annotate-loader@0.2.0
+```
 
 以上
